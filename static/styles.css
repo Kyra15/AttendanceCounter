@@ -9,7 +9,7 @@ body {
   display: flex;
   flex-direction: column;
   background-color: #071B2B;
-  align-items: center;
+  align-items: stretch;
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0;
@@ -20,12 +20,16 @@ body {
 h1 {
 	color: #071B2B;
 	font-family: 'Darumadrop One', sans-serif;
-  font-size: 3rem
+    font-size: 3rem
+	margin-bottom: 8px;
+	margin-top: 0px;
 }
 
 p {
     font-family: "LXGW WenKai Mono TC", monospace;
-    font-size: 1.5rem
+    font-size: 1.5rem;
+	margin-top: 0px;
+	margin-bottom: 24px;
 }
 
 .container {
