@@ -152,7 +152,7 @@ button {
   aspect-ratio: 400 / 150;
   box-sizing: border-box;
   padding: 0px;
-  margin: 8px
+  margin: 2px 2px 8px 2px
 }
 
 .uploaded {
