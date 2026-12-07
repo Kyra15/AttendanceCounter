@@ -9,7 +9,7 @@ body {
   display: flex;
   flex-direction: column;
   background-color: #071B2B;
-  align-items: stretch;
+  align-items: center;
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0;
