@@ -8,11 +8,11 @@ body {
   font-family: "LXGW WenKai Mono TC", monospace;
   display: flex;
   flex-direction: column;
-  flex: 1;
+  align-items: center;
   background-color: #071B2B;
-  align-items: stretch;
   min-height: 100vh;
   min-height: 100dvh;
+  width: 100%;
   margin: 0;
   padding: 0;
   text-align: center;
