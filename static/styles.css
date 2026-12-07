@@ -22,11 +22,13 @@ h1 {
   color: #071B2B;
   font-family: 'Darumadrop One', sans-serif;
   font-size: 3rem;
+  margin: 0px;
 }
 
 p {
   font-family: "LXGW WenKai Mono TC", monospace;
   font-size: 1.5rem;
+  margin: 0px;
 }
 
 .container {
@@ -39,7 +41,6 @@ p {
   flex: 1;
   box-sizing: border-box;
   padding: 32px 40px max(48px, env(safe-area-inset-bottom));
-  gap: 8px
 }
 
 .uploaded {
@@ -151,7 +152,7 @@ button {
   aspect-ratio: 400 / 150;
   box-sizing: border-box;
   margin: 0;
-  padding: 0;
+  padding: 8px
 }
 
 .uploaded {
