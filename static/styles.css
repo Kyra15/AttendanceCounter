@@ -195,17 +195,8 @@ progress::-moz-progress-bar {
 
 
 @media (max-width: 1024px) {
-  body {
-    height: auto;
-  }
-
   .container {
     width: 75%;
-    box-sizing: border-box;
-    height: auto;
-    min-height: 100vh;
-    min-height: 100dvh;
-    padding-bottom: max(48px, env(safe-area-inset-bottom));
   }
 }
 
